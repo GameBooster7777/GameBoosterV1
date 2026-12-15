@@ -1,0 +1,25 @@
+=== ГОТОВЫЕ КОМАНДЫ ДЛЯ СБОРКИ GAME BOOSTER (com.boost.game) ===
+
+Иконка с геймпадом, ракетой и надписью GAME BOOSTER V1 сохранена как:
+app/src/main/res/drawable/ic_launcher.png
+
+1. Команды для загрузки проекта на GitHub (в терминале ПК или Termux):
+   git init
+   git branch -M main
+   git add .
+   git commit -m "Game Booster V1 with custom icon"
+   git remote add origin https://github.com/ТВОЙ_ЛОГИН/GameBooster.git
+   git push -u origin main
+
+2. После push автоматически запустится GitHub Actions (.github/workflows/build.yml).
+   Готовый APK скачается из вкладки Actions -> Build Game Booster APK -> Artifacts -> GameBooster-debug.
+
+3. Полезные ADB / Root команды для проверки на телефоне:
+   # Удалить старую версию перед установкой новой подписи
+   adb uninstall com.boost.game
+
+   # Установить собранный APK
+   adb install -r app-debug.apk
+
+   # Проверить root-доступ через su
+   su -c "id"

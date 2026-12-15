@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Game Booster V1"
+        android:textColor="#FFFFFF"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvRamInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Свободно ОЗУ: ..."
+        android:textColor="#E0E0E0"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/tvHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Выбери игру. Долгое нажатие: не закрывать при бусте (VPN, мессенджер)."
+        android:textColor="#BDBDBD"
+        android:textSize="13sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvApps"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="1" />
+
+    <CheckBox
+        android:id="@+id/cbForceStop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Жёстко закрывать фоновые приложения (Root)"
+        android:textColor="#FFFFFF" />
+
+    <CheckBox
+        android:id="@+id/cbDnd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        android:text="Включить «Не беспокоить»"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnBoostLaunch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="БУСТ И ЗАПУСК" />
+
+    <Button
+        android:id="@+id/btnDisableDnd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="ВЫКЛЮЧИТЬ «НЕ БЕСПОКОИТЬ»" />
+
+    <TextView
+        android:id="@+id/tvRootStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Root: ..."
+        android:textColor="#9E9E9E"
+        android:textSize="13sp" />
+</LinearLayout>
